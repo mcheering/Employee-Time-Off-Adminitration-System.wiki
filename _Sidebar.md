@@ -33,5 +33,5 @@ Iteration 3
 
 [Fiscal Year Employee Model](https://github.com/mcheering/Employee-Time-Off-Adminitration-System/wiki/Fiscal-Year-Employee-Model)
 
-[User Model](https://github.com/mcheering/Employee-Time-Off-Adminitration-System/wiki/Fiscal-Year-User-Model)
+[User Model](https://github.com/mcheering/Employee-Time-Off-Adminitration-System/wiki/User-Model)
 </details>
