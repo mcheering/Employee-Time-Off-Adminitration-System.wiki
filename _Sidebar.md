@@ -21,6 +21,7 @@ Iteration 3
 
 [Domain Model Design](https://github.com/mcheering/Employee-Time-Off-Adminitration-System/wiki/Iteration-1-Design-Model-Domain)
 
+[Schema Design](https://github.com/mcheering/Employee-Time-Off-Adminitration-System/wiki/Iteration-1-%E2%80%90-Design-Schema)
 
 **Iteration 2**
 
