@@ -1,3 +1,3 @@
 Analysis of Domain Model Relationships
 
-![Analysis of Domain Model Relationships](documentation/screenshots/Analysis of Model Relationships.png)
+![Analysis of Domain Model Relationships](https://github.com/mcheering/Employee-Time-Off-Adminitration-System/blob/main/documentation/screenshots/Analysis%20of%20Model%20Relationships.png)
