@@ -1,16 +1,19 @@
-**GENERAL**
+<details><summary>General</summary>
 
 [Home](https://github.com/mcheering/Employee-Time-Off-Adminitration-System/wiki)
-
-**DEVELOPMENT SCHEDULE**
+</details>
+<details>
+<summary>Development Schedule</summary>
 
 [Iteration 1](https://github.com/mcheering/Employee-Time-Off-Adminitration-System/wiki/Iteration-1)
 
 Iteration 2
 
 Iteration 3
+</details>
 
-**DOCUMENTATION**
+<details>
+<summary>Documentation</summary>
 
 **Iteration 1**
 
@@ -29,3 +32,4 @@ Iteration 3
 [Fiscal Year Model](https://github.com/mcheering/Employee-Time-Off-Adminitration-System/wiki/Fiscal-Year-Model)
 
 [Fiscal Year Employee Model](https://github.com/mcheering/Employee-Time-Off-Adminitration-System/wiki/Fiscal-Year-Employee-Model)
+</details>
