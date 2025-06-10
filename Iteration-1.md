@@ -13,6 +13,7 @@ The goals for this iteration are to enable the administrator to:
   * Fiscal Year Management
   * Employee Management
   * Browse a list of available employee PTO and vacation time by fiscal year
+<iframe style="border: 1px solid rgba(0, 0, 0, 0.1);" width="800" height="450" src="https://embed.figma.com/design/j6uNWDaFgurdZKEueK0OmY/Employee_Time_Off_Adminstration_System?node-id=0-1&embed-host=share" allowfullscreen></iframe>
 * Design data model and database schema (**Terry**)
   * Company
   * Employees
