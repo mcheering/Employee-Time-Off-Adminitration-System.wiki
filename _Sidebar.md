@@ -15,7 +15,7 @@ Iteration 3
 <details>
 <summary>Documentation</summary>
 
-[Use Case Activity Diagram](https://github.com/mcheering/Employee-Time-Off-Adminitration-System/wiki/_new)
+[Use Case Activity Diagram](https://github.com/mcheering/Employee-Time-Off-Adminitration-System/wiki/Initial-Activity-Diagram)
 
 [Analysis of Domain Model Relationships](https://github.com/mcheering/Employee-Time-Off-Adminitration-System/wiki/Analysis-of-Domain-Model-Relationships)
 
