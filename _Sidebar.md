@@ -15,6 +15,8 @@ Iteration 3
 <details>
 <summary>Documentation</summary>
 
+[Analysis of Domain Model Relationships](https://github.com/mcheering/Employee-Time-Off-Adminitration-System/blob/main/documentation/screenshots/Analysis%20of%20Model%20Relationships.png)
+
 **Iteration 1**
 
 [Domain Design Model](https://github.com/mcheering/Employee-Time-Off-Adminitration-System/wiki/Iteration-1-Design-Model-Domain)
@@ -32,4 +34,7 @@ Iteration 3
 [Fiscal Year Model](https://github.com/mcheering/Employee-Time-Off-Adminitration-System/wiki/Fiscal-Year-Model)
 
 [Fiscal Year Employee Model](https://github.com/mcheering/Employee-Time-Off-Adminitration-System/wiki/Fiscal-Year-Employee-Model)
+
+[User Model](https://github.com/mcheering/Employee-Time-Off-Adminitration-System/blob/main/documentation/screenshots/User%20Model.png
+)
 </details>
