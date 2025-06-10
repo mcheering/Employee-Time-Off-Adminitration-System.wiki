@@ -15,7 +15,7 @@ Iteration 3
 <details>
 <summary>Documentation</summary>
 
-[Analysis of Domain Model Relationships](https://github.com/mcheering/Employee-Time-Off-Adminitration-System/blob/main/documentation/screenshots/Analysis%20of%20Model%20Relationships)
+[Analysis of Domain Class Relationships](https://github.com/mcheering/Employee-Time-Off-Adminitration-System/blob/main/documentation/screenshots/Analysis%20of%20Model%20Relationships.png)
 
 **Iteration 1**
 
