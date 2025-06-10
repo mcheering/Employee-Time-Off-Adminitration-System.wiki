@@ -15,13 +15,11 @@ Iteration 3
 <details>
 <summary>Documentation</summary>
 
-[Analysis of Domain Class Relationships](https://github.com/mcheering/Employee-Time-Off-Adminitration-System/blob/main/documentation/screenshots/Analysis-Model-Relationships)
+[Analysis of Domain Model Relationships](https://github.com/mcheering/Employee-Time-Off-Adminitration-System/wiki/Analysis-of-Domain-Model-Relationships)
 
 **Iteration 1**
 
 [Domain Design Model](https://github.com/mcheering/Employee-Time-Off-Adminitration-System/wiki/Iteration-1-Design-Model-Domain)
-
-[Schema Design Model](https://github.com/mcheering/Employee-Time-Off-Adminitration-System/wiki/Iteration-1-%E2%80%90-Design-Schema)
 
 **Iteration 2**
 
