@@ -19,7 +19,7 @@ The goals for this iteration are to enable the administrator to:
   * Fiscal Years
   * Fiscal Year Employees
 * Identify and design unit and integration tests (**William**)
-* Set up cloud-based hosting (**Matthew**)
+* ~~Set up cloud-based hosting (**Matthew**)~~
 
 **Week 2 Goals** 
 * Create and test models (**TBD**)
