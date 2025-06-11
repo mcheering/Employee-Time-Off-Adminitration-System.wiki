@@ -8,14 +8,11 @@ The goals for this iteration are to enable the administrator to:
 * view a list detailing available employee PTO and vacation time by fiscal year.
 
 **Week 1 Goals**
-* Create wireframes (**Matthew**)
+* Create wireframes (**Matthew**): [View Figma Wireframe](https://www.figma.com/design/j6uNWDaFgurdZKEueK0OmY/Employee_Time_Off_Adminstration_System?node-id=0-1&embed-host=share)
   * Landing page
   * Fiscal Year Management
   * Employee Management
   * Browse a list of available employee PTO and vacation time by fiscal year
-### Wireframe Design
-
-[View Figma Wireframe](https://www.figma.com/design/j6uNWDaFgurdZKEueK0OmY/Employee_Time_Off_Adminstration_System?node-id=0-1&embed-host=share)
 * Design data model and database schema (**Terry**)
   * Company
   * Employees
