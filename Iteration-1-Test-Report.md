@@ -13,7 +13,7 @@
 # View Tests
 **Performed by:** Matthew Heering
 ## Jest Unit Test Report
-### Goal of these tests was to verify that the components were rendering correctly. Initially, I wanted to perform end-to-end (e2e) testing; however, e2e testing with Jest on our framework proved to be impossible. The issue was that we are using a React front end for a Ruby on Rails application, and when I tried testing the workflows in Jest, it would break every time the window pointed to a new route. Jest, in this tech stack, works best as a component tester, verifying the functionality of the component by itself, examining its rendering, and any conditional logic that affects the view based on the data sent from the model. I'm sharing here a report showing all tests created for each component that currently pass.  
+### Goal of these tests is to verify components are rendering correctly. End-to-end (e2e) testing was the goal with this testing framework; however, e2e testing with Jest on React + Ruby on Rails tech stack proved to be impossible. The issue a React front poses for a Ruby on Rails application has to d owith page re-renders. Testing workflows in Jest would fail every time the window pointed to a new route. Jest, in this tech stack, works best as a component tester, verifying the functionality of the component by itself, examining its rendering, and any conditional logic that affects the view based on the data sent from the model. Shared below is a report showing all tests created for each component that currently pass.  
 **Environment Info:**
 
 - **Test Runner:** Jest  
@@ -117,7 +117,7 @@
 | 🧪 Result     | ✅ All Tests Passed |
 
 ## Cypress E2E Test Report
-### Cypress was a tool I came across that would allow us to do e2e testing with our tech stack.  It operates by spinning up a server for your application to run on, and by specifying elements in the view and actions to those elements, you can simulate a user interacting with the application to see if users can complete each workflow without breaking the application. In these tests' current iteration, the tests are fairly straightforward; however, further development of these tests is needed.  While some tests are conducted when the user misuses the application, we can be more creative.  Specifically, by conducting a test for each form that allows users to enter invalid data, ensure the form handles these errors in a user-friendly manner. 
+### Cypress is a tool that allows e2e testing with our tech stack.  It operates by spinning up a server for your application to run on, and by specifying elements in the view and actions to those elements, you can simulate a user interacting with the application to see if users can complete each workflow without breaking the application. In these tests' current iteration, the tests are fairly straightforward; however, further development of these tests is needed.  While some tests are conducted when the user misuses the application, we can be more creative.  Specifically, by conducting a test for each form that allows users to enter invalid data, ensure the form handles these errors in a user-friendly manner. Shared below is a report showing all tests created for each workflow currently passes.  
 **Environment Info:**
 
 - **Cypress Version:** 14.5.0  
