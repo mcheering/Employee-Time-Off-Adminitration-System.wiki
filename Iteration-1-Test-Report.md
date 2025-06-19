@@ -169,7 +169,7 @@ Ensures new employees can be created through the form, and handles email duplica
 ## 📋 Admin Workflow - Fiscal Year Employees Filter
 
 **Description:**  
-Verifies that filtering employees by fiscal year updates the table correctly and allows navigation to employee detail pages.
+Verifies that filtering employees by fiscal year updates the table correctly and allows navigation to employee detail pages. This test will go through every year i the table, and verify only employees for that fiscal year are shown. 
 
 | Test Description                                                                 | Status | Duration |
 |----------------------------------------------------------------------------------|--------|----------|
