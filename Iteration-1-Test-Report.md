@@ -11,7 +11,7 @@
 # Controller Tests
 **Performed by:** William Pevytoe
 ## Employee
-### Test for Index Page: Verifies that the index page for employees loads successfully
+#### Test for Index Page: Verifies that the index page for employees loads successfully
 ### Test for New Employee Page: The new employee form page is rendered successfully.
 ### Test for Employee Creation: Ensures that a new employee can be successfully created with valid attributes and that the count of employees increases by 1 after the creation.
 ### Test for Employee Show Page: Checks that the show page for the employee is rendered correctly.
