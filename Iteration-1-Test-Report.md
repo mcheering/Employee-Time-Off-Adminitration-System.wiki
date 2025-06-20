@@ -10,30 +10,30 @@
 
 # Controller Tests
 **Performed by:** William Pevytoe
-## Employee
+### Employee
 #### Test for Index Page: Verifies that the index page for employees loads successfully
-### Test for New Employee Page: The new employee form page is rendered successfully.
-### Test for Employee Creation: Ensures that a new employee can be successfully created with valid attributes and that the count of employees increases by 1 after the creation.
-### Test for Employee Show Page: Checks that the show page for the employee is rendered correctly.
-### Test for Edit Employee Page: Verifies that the edit employee form is displayed correctly for an existing employee.
-### Test for Employee Update: An employee's details can be updated successfully, and the changes are properly reflected.
-### Test for Employee Deletion: Ensures that an employee can be deleted and that the employee count decreases by 1 after the deletion
-## Fiscal Year Employee
-### Test for Fixture Validity: Verifies that the FiscalYearEmployee fixture record is valid
-### Test for Employee Name Delegation: Ensures that the employee_name attribute of FiscalYearEmployee correctly delegates to the name attribute of the associated Employee model
-### Test for Fiscal Year Caption Delegation: Confirms that the fiscal_year_caption attribute of FiscalYearEmployee correctly delegates to the caption attribute of the associated FiscalYear model.
-### Test for Years of Service Calculation: Verifies that the years_of_service method correctly returns 0 for an employee who was hired in the current fiscal year.
-### Test for Earned Vacation Days Calculation: Ensures that the earned_vacation_days method correctly returns 0 for a fixture FiscalYearEmployee.
-### Test for Allotted PTO Days: Confirms that the allotted_pto_days method works correctly for a mid-year hire and returns a numeric value.
-## Fiscal Year
-### Test for Creating a Brand-New Fiscal Year: Verifies that a new fiscal year can be successfully created with valid start and end dates.
-### Test for Preventing Overlapping Fiscal Year Creation: Ensures that a new fiscal year cannot be created if its start and end dates overlap with an existing fiscal year, and checks for the correct error message.
-### Test for Updating an Existing Fiscal Year: Confirms that an existing fiscal year can be updated successfully, including verifying that the end_date is updated and the response contains the correct fiscal year caption.
-### Test for Preventing Invalid Date Order: Verifies that an update to a fiscal year is rejected if the start_date is after the end_date, ensuring the correct error message is returned.
-## Supervisors
-### Test for Index Loading Only Supervisors: Verifies that the index action correctly loads only supervisors by checking that the supervisor is included in the list of supervisors, while a non-supervisor is excluded.
-## Administrators
-### Test for Dashboard Action Assignments: Verifies that the dashboard action successfully assigns the correct data for @employees, @fiscal_years, and @fiscal_year_employees. It checks that the admin and employees are included in the list of employees, that all fiscal years are correctly assigned, and that the fiscal year employee data is an array with the correct records for employees.
+#### Test for New Employee Page: The new employee form page is rendered successfully.
+#### Test for Employee Creation: Ensures that a new employee can be successfully created with valid attributes and that the count of employees increases by 1 after the creation.
+#### Test for Employee Show Page: Checks that the show page for the employee is rendered correctly.
+#### Test for Edit Employee Page: Verifies that the edit employee form is displayed correctly for an existing employee.
+#### Test for Employee Update: An employee's details can be updated successfully, and the changes are properly reflected.
+#### Test for Employee Deletion: Ensures that an employee can be deleted and that the employee count decreases by 1 after the deletion
+### Fiscal Year Employee
+#### Test for Fixture Validity: Verifies that the FiscalYearEmployee fixture record is valid
+#### Test for Employee Name Delegation: Ensures that the employee_name attribute of FiscalYearEmployee correctly delegates to the name attribute of the associated Employee model
+#### Test for Fiscal Year Caption Delegation: Confirms that the fiscal_year_caption attribute of FiscalYearEmployee correctly delegates to the caption attribute of the associated FiscalYear model.
+#### Test for Years of Service Calculation: Verifies that the years_of_service method correctly returns 0 for an employee who was hired in the current fiscal year.
+#### Test for Earned Vacation Days Calculation: Ensures that the earned_vacation_days method correctly returns 0 for a fixture FiscalYearEmployee.
+#### Test for Allotted PTO Days: Confirms that the allotted_pto_days method works correctly for a mid-year hire and returns a numeric value.
+### Fiscal Year
+#### Test for Creating a Brand-New Fiscal Year: Verifies that a new fiscal year can be successfully created with valid start and end dates.
+#### Test for Preventing Overlapping Fiscal Year Creation: Ensures that a new fiscal year cannot be created if its start and end dates overlap with an existing fiscal year, and checks for the correct error message.
+#### Test for Updating an Existing Fiscal Year: Confirms that an existing fiscal year can be updated successfully, including verifying that the end_date is updated and the response contains the correct fiscal year caption.
+#### Test for Preventing Invalid Date Order: Verifies that an update to a fiscal year is rejected if the start_date is after the end_date, ensuring the correct error message is returned.
+### Supervisors
+#### Test for Index Loading Only Supervisors: Verifies that the index action correctly loads only supervisors by checking that the supervisor is included in the list of supervisors, while a non-supervisor is excluded.
+### Administrators
+#### Test for Dashboard Action Assignments: Verifies that the dashboard action successfully assigns the correct data for @employees, @fiscal_years, and @fiscal_year_employees. It checks that the admin and employees are included in the list of employees, that all fiscal years are correctly assigned, and that the fiscal year employee data is an array with the correct records for employees.
 
 # View Tests
 **Performed by:** Matthew Heering
