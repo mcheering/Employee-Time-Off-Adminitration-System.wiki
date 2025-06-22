@@ -122,6 +122,9 @@ Confirms method all_supervisors returns employees from the employees table with 
 
 # Controller Tests
 **Performed by:** William Pevytoe
+
+You can view test coverage results [here](https://tt00193.github.io/cs6920-iteration1-tests/#_AllFiles).
+
 ### Employee
 #### Test for Index Page: Verifies that the index page for employees loads successfully
 #### Test for New Employee Page: The new employee form page is rendered successfully.
