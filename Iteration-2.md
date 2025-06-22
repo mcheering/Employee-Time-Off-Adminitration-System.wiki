@@ -12,7 +12,7 @@ This iteration will cover the following user stories:
 
 **GOALS**
 
-***Week 1***
+**Week 1**
 * Design models for time-off requests and absences.
 * Implement models for time-off requests and absences.
 * Test models for time-off requests and absences.
@@ -27,7 +27,7 @@ This iteration will cover the following user stories:
     * Dashboard   
     * Review and approve/deny a request
 
-***Week 2***
+**Week 2**
 * Design and implement controllers and views for employee dashboard.  
     * Submit time-off request
     * See a list of submitted time-off requests, including status
