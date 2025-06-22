@@ -1,7 +1,7 @@
 # Model Tests
 **Performed by:** Terry Thompson
 
-MiniTest and SimpleCov were used to conduct unit tests.  MiniTest is a popular Ruby testing framework that Ruby on Rails automatically installs.  SimpleCov is a code coverage framework that identifies which lines of code are "hit" or not.  Unit tests covered 100% model code.  The following describes the tests conducted.
+MiniTest and SimpleCov were used to conduct unit tests.  MiniTest is a popular Ruby testing framework that Ruby on Rails automatically installs.  SimpleCov is a code coverage framework that identifies which lines of code are "hit" or not.  Unit tests covered 100% model code.  The following describes the tests conducted.  You can view test coverage results [here](https://tt00193.github.io/cs6920-iteration1-tests/#_AllFiles).
 
 ## Company
 **Test:** "should create company with valid attributes"
