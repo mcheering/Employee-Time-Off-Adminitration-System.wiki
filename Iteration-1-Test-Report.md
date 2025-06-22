@@ -1,12 +1,123 @@
 # Model Tests
 **Performed by:** Terry Thompson
+MiniTest and SimpleCov were used to conduct unit tests.  MiniTest is a popular Ruby testing framework that Ruby on Rails automatically installs.  SimpleCov is a code coverage framework that identifies which lines of code are "hit" or not.  Unit tests covered 100% model code.  The following describes the tests conducted.
+
 ## Company
+**Test:** "should create company with valid attributes"
+Confirms that an error is generated when validating a company model with a nil name attribute.
+
+## Administrator
+The administrator class uses the employee table to supply its data, which is read only.  The tests conducted did not attempt to validate whether values for attributes where presence since these were already validated in the employee model.
+
+**Test:** "name returns full name of administrator"
+Confirms the name method returns the administrator.ßs full name in the format <first_name> <last_name>.
+
+**Test:** "all_administrators returns all administrators"
+Confirms method all_administrators returns employees from the employees table with an is_adminstrator field equal to true.
 
 ## Employees
+**Test:** "should create employee with valid attributes"
+Confirms that errors are generated when required attributes first_name, last_name, hire_date, email, and password are individually nil.
+
+**Test** "hire date before termination date should create error"
+Confirms that a terminate date is invalid if it occurs after the employee's hire date.
+
+**Test** "termination_date equals hire_date does not cause an error"
+Confirms that an employee can be hired and terminated on the same day.
+
+**Test:** "name should return <first_name> <last_name>" 
+Confirms the name method returns the employee's full name in the format <first_name> <last_name>.
+
+**Test** "supervisor_name should return supervisor's name when supervisor_id is not nil"
+Confirms the name of the employee's supervisor is returned.
+
+**Test** "supervisor_name should return 'none' when supervisor_id is nil"
+Confirms "none" is returned for an employee not assigned to a supervisor.  This might occur is the employee is the company CEO or has not yet been assigned to a supervisor.
+
+**Test** "email should be unique" 
+Confirms that the email address can be assigned to only one employee.
+
+**Test** "email must contain '@'"
+Confirms that an employee's email address must contain "@".
+
+**Test** "email must have a domain"
+Confirms that a valid employee email address must contain a domain (e.g, "gmail.com")
+
+**Test** "is_supervisor should default to false"
+Confirms that new employee models default to false for is_supervisor.
+
+**Test** "is_administrator should default to false"
+Confirms that new employee models default to false for is_administrator.
 
 ## Fiscal Years
+**Test:** "test should create fiscal year with valid attributes"
+Confirms that a valid fiscal year must have values assigned to its start and end date attributes.
+
+**Test:**  "start_date does is not in the middle of an existing fiscal year"
+Confirms that a fiscal year's start date does not fall in an existing fiscal year.
+
+**Test:** "end_date does is not in the middle of an existing fiscal year"
+Confirms that a fiscal year's end date does not fall in an existing fiscal year.
+
+**Test:** "start date before end date"
+Confirms that a fiscal year's start date must be before its end date.
+
 
 ## Fiscal Year Employees
+
+**Test:** "fiscal year employee should be valid with all required attributes"
+Confirms the model as assigned values for its fiscal_year and employee fields.
+
+**Test:** "fiscal year employee name should match employee name"
+Confirms that FiscalYearEmployee.name = FiscalYearEmployee.employee.name
+
+**Test:** "fiscal year caption should match fiscal year caption"
+Confirms FiscalYearEmployee.fiscal_year_caption = FiscalYearEmployee.fiscal_year.caption
+
+**Test:** "fiscal year employee hire date should match employee hire date"
+Confirms FiscalYearEmployee.hire_date = FiscalYearEmployee.employee.hire_date
+
+**Test:** "fiscal year employee termination date should match employee termination date"
+Confirms FiscalYearEmployee.termination_date = FiscalYearEmployee.employee.termination_date
+
+Most of the tests for Fiscal Year Employees were for derived attributes, as there are only two concrete attributes in the class.  Numerous edge case tests were conducted to verify calculated values for the following attributes:
+
+**Tests:**
+* **years_of_service()**
+   *  "years of service should equal 0 for employee 
+    hired during fiscal year"
+    * "years of service should equal 0 for employee hired six months before the fiscal year start"
+    * "years of service should equal 1 for employee hired more than six months before the fiscal year start"
+    * "years of service should equal 5 for employee hired five years six months before fiscal year start date"
+    * "years of service should equal 6 for employee hired more than six years six months before fiscal year start date"
+* earned_vacation
+    * "earned vacation days should equal 0 for employee with 0 years of service"
+    * "earned vacation days for 1 year of service"
+    * "earned vacation days for 5 years of service"
+    * "earned vacation days for 6 years of service"
+    * "earned vacation days for 15 years of service" 
+    * "earned vacation days for 16 years of service"
+    * "earned vacation days for 20 years of service"
+* allotted PTO
+    _**(Fiscal Year = Calendar Year)**_
+    * "allotted PTO equals 9 for employee hired before fiscal year start date"
+    * "allotted PTO equals 8.5 for employee hired on January 31"
+    * "allotted PTO equals 0 for employee hired on December 31"
+    * "allotted PTO equals 4.5 for employee hired during sixth month of the the fiscal year"
+    _**(Fiscal Year spans two calendar years)**_
+    * "allotted PTO equals 9 for employee hired during seventh month of the fiscal year for multi-year fiscal year"
+    * "allotted PTO equals 8.0 for employee hired during first month of the fiscal year for multi-year fiscal year"
+    * "allotted PTO equals 0 for employee hired during last month of the fiscal year for multi-year fiscal year"
+
+
+## Supervisors
+The supervisor class uses the employee table to supply its data, which is read only.  The tests conducted did not attempt to validate whether values for attributes where presence since these were already validated in the employee model.
+
+**Test:** "name returns full name of supervisor"
+Confirms the name method returns the supervisor's full name in the format <first_name> <last_name>.
+
+**Test:** "all_supervisors returns all supervisors"
+Confirms method all_supervisors returns employees from the employees table with an is_supervisor field equal to true.
 
 # Controller Tests
 **Performed by:** William Pevytoe
