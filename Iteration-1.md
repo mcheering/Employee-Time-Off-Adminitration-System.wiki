@@ -14,15 +14,15 @@ The goals for this iteration are to enable the administrator to:
   * ~~Employee Management~~
   * ~~Browse a list of available employee PTO and vacation time by fiscal year~~
 * Design data model and database schema (**Terry**)
-  * Company
-  * Employees
-  * Fiscal Years
-  * Fiscal Year Employees
-* Identify and design unit and integration tests (**William**)
+  * ~~Company~~
+  * ~~Employees~~
+  * ~~Fiscal Years~~
+  * ~~Fiscal Year Employees~~
+* ~~Identify and design unit and integration tests (**William**)~~
 * ~~Set up cloud-based hosting (**Matthew**)~~
 
 **Week 2 Goals** 
-* Create and test models (**TBD**)
-* Create and test tables (**TBD**)
-* Create and test controllers(**TBD**)
-* Create and test views (**Matthew**)
+* ~~Test models (**Terry**)~~
+* ~~Create models and tables (**William**)~~
+* ~~Create and test controllers(**William**)~~
+* ~~Create and test views (**Matthew**)~~
