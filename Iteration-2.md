@@ -10,22 +10,31 @@ This iteration will cover the following user stories:
 
 > Executive Assistant. As the CEO’s executive assistant, I want approved time-off requests to generate records of employee absences automatically.
 
-Goals
+**Goals**
 Week 1 
 * Design models for time-off requests and absences.
 * Implement models for time-off requests and absences.
 * Test models for time-off requests and absences.
-* Create wireframes for views
-* Employee dashboard
-* Supervisor dashboard
+* Create sample time-off request data
+* Create wireframes for Employee views
+    * Employee dashboard
+    * Time-off form
+* Create wireframes for Supervisor 
+    * Dashboard
+    * Review and approve/deny a request
 * Administrator dashboard changes
+    * Dashboard   
+    * Review and approve/deny a request
 
 Week 2
-* Design and implement controllers and views for an employee dashboard.  
-* Submit time-off request
-* See a list of submitted time-off requests, including status
+* Design and implement controllers and views for employee dashboard.  
+    * Submit time-off request
+    * See a list of submitted time-off requests, including status
 * Design and implement controllers and views for the supervisor dashboard.
-* See list of employee requests
-* Approve/deny a request
+    * See list of employee requests
+    * Approve/deny a request
+* Design and implement controllers and views for the supervisor view
+    * see list of employee requests
+    * approve/deny a request
 
 
