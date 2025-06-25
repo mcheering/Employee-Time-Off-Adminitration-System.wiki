@@ -1,5 +1,4 @@
-#Windows:
-## Using WSL:
+# Windows Using WSL:
 ### Open a Windows PowerShell and utilize the command:
 #### _wsl --install -d Ubuntu-24.04_ (This will install a Ubuntu Server)
 ### In the PowerShell terminal run the command:
