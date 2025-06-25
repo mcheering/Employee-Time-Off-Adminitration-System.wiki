@@ -1,8 +1,8 @@
 # Windows Using WSL:
 ### Open a Windows PowerShell and utilize the command:
-#### wsl --install -d Ubuntu-24.04
+##### wsl --install -d Ubuntu-24.04
 ### In the PowerShell terminal run the command:
-#### wsl.exe -d Ubuntu-24.04
+##### wsl.exe -d Ubuntu-24.04
 ### Once the Ubuntu Server spins up it will open a Linux terminal. Run the following commands:
 ##### curl https://mise.run | sh
 ##### echo 'eval "$(~/.local/bin/mise activate)"' >> ~/.bashrc
