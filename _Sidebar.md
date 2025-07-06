@@ -15,17 +15,17 @@ Iteration 3
 <details>
 <summary> Deliverables</summary>
 
-Iteration 1
+**Iteration 1**
 
 [Test Report](https://github.com/mcheering/Employee-Time-Off-Adminitration-System/wiki/Iteration-1-Test-Report)
 
-Iteration 2
+**Iteration 2**
 
 Click [here](https://github.com/mcheering/Employee-Time-Off-Adminitration-System/wiki/Iteration-2) to see items accomplished for this iteration.
 
 [Test Report](https://github.com/mcheering/Employee-Time-Off-Adminitration-System/wiki/Iteration-2-Test-Report)
 
-Iteration 3
+**Iteration 3**
 </details>
 
 <details>
