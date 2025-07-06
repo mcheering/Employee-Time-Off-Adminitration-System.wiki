@@ -20,21 +20,21 @@ This iteration will cover the following user stories:
 * ~~Create wireframes for Employee views~~
     * ~~Employee dashboard~~
     * ~~Time-off form~~
-* ~~Create wireframes for Supervisor ~~
-    * Dashboard
-    * Review and approve/deny a request
-* Administrator dashboard changes
-    * Dashboard   
-    * Review and approve/deny a request
+* ~~Create wireframes for Supervisor~~
+    * ~~Dashboard~~
+    * ~~Review and approve/deny a request~~
+* ~~Administrator dashboard changes~~
+    * ~~Dashboard~~   
+    * ~~Review and approve/deny a request~~
 
 **Week 2**
-* Design and implement controllers and views for employee dashboard.  
-    * Submit time-off request
-    * See a list of submitted time-off requests, including status
-* Design and implement controllers and views for the supervisor dashboard.
-    * See list of employee requests
-    * Approve/deny a request
-* Design and implement controllers and views for the supervisor view
+* ~~Design, implement, and test controllers and views for employee dashboard.~~  
+    * ~~Submit time-off request~~
+    * ~~See a list of submitted time-off requests, including status~~
+* ~~Design, implement, and test controllers and views for the supervisor dashboard.~~
+    * ~~See list of employee requests~~
+    * ~~Approve/deny a request~~
+* Design and implement controllers and views for the administrator~~
     * see list of employee requests
     * approve/deny a request
 
