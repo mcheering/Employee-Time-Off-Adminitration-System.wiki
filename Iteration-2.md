@@ -2,13 +2,13 @@ Iteration 2 fleshes out the submission and approval process for time-off request
 
 This iteration will cover the following user stories:
 
-> Employee. As an employee, I want to submit a time-off request without having to download and print a paper form so that I don’t have to waste time and paper printing it.
+> Employee. As an employee, I want to submit a time-off request without having to download and print a paper form so that I don’t have to waste time and paper printing it. **DONE**
 
-> Employee. As an employee, I want to know whether my time-off request is approved or denied as soon as possible.
+> Employee. As an employee, I want to know whether my time-off request is approved or denied as soon as possible. **DONE**
 
-> Supervisor. As a supervisor, I want to approve or deny my subordinate’s request digitally so that documents don’t get delayed and I can improve the confidentiality of requests and my responses.
+> Supervisor. As a supervisor, I want to approve or deny my subordinate’s request digitally so that documents don’t get delayed and I can improve the confidentiality of requests and my responses. **DONE**
 
-> Executive Assistant. As the CEO’s executive assistant, I want approved time-off requests to generate records of employee absences automatically.
+> Executive Assistant. As the CEO’s executive assistant, I want approved time-off requests to generate records of employee absences automatically. **DEFERRED TO NEXT ITERATION**
 
 **GOALS**
 
