@@ -8,7 +8,7 @@ This iteration will cover the following user stories:
 
 > Supervisor. As a supervisor, I want to approve or deny my subordinate’s request digitally so that documents don’t get delayed and I can improve the confidentiality of requests and my responses. **(DONE)**
 
-> Executive Assistant. As the CEO’s executive assistant, I want approved time-off requests to generate records of employee absences automatically. **(DEFERRED TO NEXT ITERATION)**
+> Executive Assistant. As the CEO’s executive assistant, I want approved time-off requests to generate records of employee absences automatically. **(DONE)**
 
 **GOALS**
 
@@ -35,7 +35,7 @@ This iteration will cover the following user stories:
     * ~~See list of employee requests~~
     * ~~Approve/deny a request~~
 * Design and implement controllers and views for the administrator~~
-    * see list of employee requests
-    * approve/deny a request
+    * ~~see list of employee requests~~
+    * ~~approve/deny a request~~
 
 
