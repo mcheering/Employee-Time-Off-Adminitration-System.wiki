@@ -10,7 +10,9 @@
 # User stories
 As a user, I want to select the role I am using to access the system when I have multiple roles.
 
-As the Executive Assistant, I want to open a new year and have current employees automatically added to it.**Goals**
+As the Executive Assistant, I want to open a new year and have current employees automatically added to it.
+
+**Goals**
 Week 1
 * Complete Administrator functionality.
 * Create a login page and make it the landing page.
