@@ -9,7 +9,7 @@
 
 [Iteration 2](https://github.com/mcheering/Employee-Time-Off-Adminitration-System/wiki/Iteration-2)
 
-Iteration 3
+[Iteration 3](https://github.com/mcheering/Employee-Time-Off-Adminitration-System/wiki/Iteration-3)
 </details>
 
 <details>
