@@ -13,15 +13,15 @@ This iteration will cover the following user stories:
 **GOALS**
 
 **Week 1**
-~~* Design models for time-off requests and absences.~~
-~~* Implement models for time-off requests and absences.~~
-~~* Test models for time-off requests and absences.~~
-~~* Create sample time-off request data~~
-~~* Create wireframes for Employee views~~
-    ~~* Employee dashboard~~
-    ~~* Time-off form~~
-~~* Create wireframes for Supervisor ~~
-    ~~* Dashboard
+* ~~Design models for time-off requests and absences.~~
+* ~~Implement models for time-off requests and absences.~~
+* ~~Test models for time-off requests and absences.~~
+* ~~Create sample time-off request data~~
+* ~~Create wireframes for Employee views~~
+    * ~~Employee dashboard~~
+    * ~~Time-off form~~
+* ~~Create wireframes for Supervisor ~~
+    * Dashboard
     * Review and approve/deny a request
 * Administrator dashboard changes
     * Dashboard   
