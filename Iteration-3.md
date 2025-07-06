@@ -4,6 +4,8 @@
 * The administrator can approve/deny time-off requests.
 * The administrator can request additional information.
 * The administrator can open a new year with active employees automatically added to it.
+* The administrator can close and reopen a year.
+* Employees can only submit requests for open years.
 
 # User stories
 As a user, I want to select the role I am using to access the system when I have multiple roles.
