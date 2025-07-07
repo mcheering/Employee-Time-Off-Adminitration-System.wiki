@@ -40,7 +40,47 @@ The employee was allotted nine PTO days for the fiscal year and took 0.5 days. T
 fiscal_year_employee :four earned 15 vacation days and took five.  This test confirms this employee has ten days remaining. 
 
 ## Time-Off Requests
+
+**test should create time_off_request with valid data**
+Confirms that errors are thrown when the fiscal_year_employee, submitted_by_id, request_date, and reason attributes are nil.
+
+**test submitted_by_name equals employee name that matches submitted_by_id"**
+Confirms that the method returns the correct name of the employee associated with the submitted_by_id value.
+
+**test from_date equals 1/5/2025**
+Confirms the method returns the earliest date contained in the time-off request.
+
+**test to_date equals 1/6/2025**
+Confirms the method returns the latest date contained in the time-off request.
+
+The following tests confirm that the status method returns correct values based on certain conditions:
+* test status equals decided when final_decision_date has a value.
+* test status equals information needed when additional_information_date has a value.
+* test status equals supervisor reviewed when supervisor_decision_date and additional_information_date and information_date_received have values
+*test status equals information needed when supervisor_decision_date and additional_information_date have values and information_date_received does not.
+* test status equals supervisor reviewed when supervisor_decision_date has a value.
+* test status equals pending when requested_date has a value.
+
+
+The following tests confirm that delegated attributes return the correct values:
+* test employee_name equals fiscal_year_employee.employee_name
+* test fiscal_year_caption equals fiscal_year_employee.fiscal_year_caption
+* test supervisor_name equals supervisor.name
+
+The following tests confirmed that method reason_caption returned an appropriate string when the reason attribute was set to certain values:
+
+* reason_caption returns "bereavement" when reason equals bereavement
+* reason_caption returns "jury duty" when reason equals jury_duty
+* reason_caption returns "pto" when reason equals pto
+* reason_caption returns "other" when reason equals other
+* reason_caption returns "unpaid" when reason equals unpaid
+* reason_caption returns "vacation" when reason equals vacation
+
 ## Time-Off
+**test Time off must contain valid data**
+Confirms that errors are thrown when the date and time_off_request_id attributes are nil.
+
+
 # Controller Tests
 ## Supervisors
 ### Test for show defaults to current fiscal year: 
