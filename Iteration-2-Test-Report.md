@@ -3,12 +3,42 @@ Performed by: Terry Thompson
 
 MiniTest and SimpleCov were used to conduct unit tests. MiniTest is a popular Ruby testing framework that Ruby on Rails automatically installs. SimpleCov is a code coverage framework that identifies which lines of code are "hit" or not. Unit tests covered 100% model code. The following describes the tests conducted. You can view test coverage results [here](https://tt00193.github.io/cs6920-iteration2-tests/#_AllFiles).
 ## Fiscal Year Employees (_Additional Tests_)
-Added a suite of tests for days taken for each of the time-off reason categories (PTO, vacation, jury duty, bereavement, unpaid, and other).
+Added a suite of tests to confirm the functionality of methods that calculate days taken for each of the time-off reason categories (PTO, vacation, jury duty, bereavement, unpaid, and other).  Each method passes parameters to a private helper method to do the actual calculation.
 
 **test taken_pto_days equals 0.5 for fiscal_year_employee(:one)**
-fiscal_year_employee submitted a request for two PTO days totaling 1.5 days.  The employee did not take the full day, despite it being approved.  This test confirmed that only taken days are counted.
 
-** test taken_jury_days equals 3.0 for fiscal_year_employee(:one) **
+fiscal_year_employee :one submitted a request for two PTO days totaling 1.5 days.  The employee did not take the full day despite it being approved.  This test confirmed that only taken days are counted.
+
+**test taken_jury_days equals 3.0 for fiscal_year_employee(:one)**
+
+Confirms the method correctly sums days taken for jury duty.
+
+**test taken_bereavement_days equals 2.0 for fiscal_year_employee(:one)**
+
+Confirms the method correctly sums days taken for bereavement.
+
+**test taken_other_days equal 2.0 for employee(:one)**
+
+Confirms the method correctly sums days taken for other.
+
+**test taken_vacation_days equals 5.0 for fiscal_year_employee(:one)**
+
+Confirms the method correctly sums days taken for vacation.
+
+**test taken_unpaid_days equals 3.0 for fiscal_year_employee(:one)**
+
+Confirms the method correctly sums unpaid days taken.
+
+The next set of tests confirms that the methods to calculate remaining vacation and PTO days are correct.
+
+**test remaining_pto_days equal 8.5 for fiscal_year_employee(:one)**
+
+The employee was allotted nine PTO days for the fiscal year and took 0.5 days. This test confirms the employee has 8.5 PTO days remaining.
+
+**test remaining_vacation_days equals 10 for fsical_year_employee(:four)**
+
+fiscal_year_employee :four earned 15 vacation days and took five.  This test confirms this employee has ten days remaining. 
+
 ## Time-Off Requests
 ## Time-Off
 # Controller Tests
