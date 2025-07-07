@@ -1,5 +1,8 @@
 # Model Tests
-You can see visual results of the tests [here](https://tt00193.github.io/cs6920-iteration2-tests/#_AllFiles).
+Performed by: Terry Thompson
+
+MiniTest and SimpleCov were used to conduct unit tests. MiniTest is a popular Ruby testing framework that Ruby on Rails automatically installs. SimpleCov is a code coverage framework that identifies which lines of code are "hit" or not. Unit tests covered 100% model code. The following describes the tests conducted. You can view test coverage results[here](https://tt00193.github.io/cs6920-iteration2-tests/#_AllFiles).
+## Fiscal Year Employees (_Additional Tests_)
 ## Time-Off Requests
 ## Time-Off
 # Controller Tests
