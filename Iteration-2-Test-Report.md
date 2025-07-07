@@ -2,7 +2,7 @@
 # Controller Tests
 ##Test for show defaults to current fiscal year:
 ####Ensures that calling show with no fiscal_year_id parameter renders successfully and that selected_fy is set to the fiscal year covering today.
-##Test for show respects fiscal_year_id param: 
+##Test for show respects fiscal_year_id param:
 ####Verifies that when fiscal_year_id is passed, selected_fy matches that ID.
 ##Test for show filters by status:
 #### Confirms that, for a given fiscal year and a non‐blank status (e.g. “decided”), the time_off_requests_payload only contains requests whose status matches.
@@ -22,13 +22,13 @@
 ####Confirms that each entry in calendar_data arrays includes all of :date, :employee_name, :reason, :amount, and :status.
 ##Test for time_off_requests_payload includes decision breakdown keys:
 ####Ensures each payload item’s :decision_breakdown hash contains "approved", "denied", and "pending" keys.
-##Test for fye_records is empty if no fiscal year param and no current FY: 
+##Test for fye_records is empty if no fiscal year param and no current FY:
 ####After removing all FYEs for the selected (non-current) fiscal year, checks that fye_records is an empty Array.
 ##Test for show handles nonexistent fiscal_year_id param:
 ####With an invalid fiscal_year_id, asserts selected_fy is nil, fye_records is empty, but time_off_requests_payload still returns some requests.
-##Test for show filters by status with no matches yields empty payload: 
+##Test for show filters by status with no matches yields empty payload:
 ####Verifies that filtering on a non-existent status returns an empty time_off_requests_payload.
-##Test for show does not filter by status when status param is blank: 
+##Test for show does not filter by status when status param is blank:
 ####Ensures that a blank status parameter does not apply any filtering and returns all requests.
 
 
