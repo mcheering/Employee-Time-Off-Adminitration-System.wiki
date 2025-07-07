@@ -10,7 +10,7 @@
 #### Confirms that, for a given fiscal year and a non‐blank status (e.g. “decided”), the time_off_requests_payload only contains requests whose status matches.
 
 ## Test for show assigns selected_fy default to current:
-####( Duplicate of first test) Double-checks that selected_fy falls back to the current fiscal year when no parameter is provided.
+#### ( Duplicate of first test) Double-checks that selected_fy falls back to the current fiscal year when no parameter is provided.
 
 ## Test for show assigns selected_fy from param:
 #### Similar to “respects fiscal_year_id,” ensures selected_fy is correctly drawn from params when present.
