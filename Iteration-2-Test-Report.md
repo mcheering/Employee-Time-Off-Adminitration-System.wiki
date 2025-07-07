@@ -1,8 +1,14 @@
 # Model Tests
 Performed by: Terry Thompson
 
-MiniTest and SimpleCov were used to conduct unit tests. MiniTest is a popular Ruby testing framework that Ruby on Rails automatically installs. SimpleCov is a code coverage framework that identifies which lines of code are "hit" or not. Unit tests covered 100% model code. The following describes the tests conducted. You can view test coverage results[here](https://tt00193.github.io/cs6920-iteration2-tests/#_AllFiles).
+MiniTest and SimpleCov were used to conduct unit tests. MiniTest is a popular Ruby testing framework that Ruby on Rails automatically installs. SimpleCov is a code coverage framework that identifies which lines of code are "hit" or not. Unit tests covered 100% model code. The following describes the tests conducted. You can view test coverage results [here](https://tt00193.github.io/cs6920-iteration2-tests/#_AllFiles).
 ## Fiscal Year Employees (_Additional Tests_)
+Added a suite of tests for days taken for each of the time-off reason categories (PTO, vacation, jury duty, bereavement, unpaid, and other).
+
+**test taken_pto_days equals 0.5 for fiscal_year_employee(:one)**
+fiscal_year_employee submitted a request for two PTO days totaling 1.5 days.  The employee did not take the full day, despite it being approved.  This test confirmed that only taken days are counted.
+
+** test taken_jury_days equals 3.0 for fiscal_year_employee(:one) **
 ## Time-Off Requests
 ## Time-Off
 # Controller Tests
