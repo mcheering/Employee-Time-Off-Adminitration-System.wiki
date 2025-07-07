@@ -1,50 +1,111 @@
 # Model Tests
 # Controller Tests
-## Test for show defaults to current fiscal year: 
+## Supervisors
+### Test for show defaults to current fiscal year: 
 #### Ensures that calling show with no fiscal_year_id parameter renders successfully and that selected_fy is set to the fiscal year covering today.
 
-## Test for show respects fiscal_year_id param:
+### Test for show respects fiscal_year_id param:
 #### Verifies that when fiscal_year_id is passed, selected_fy matches that ID.
 
-## Test for show filters by status:
+### Test for show filters by status:
 #### Confirms that, for a given fiscal year and a non‐blank status (e.g. “decided”), the time_off_requests_payload only contains requests whose status matches.
 
-## Test for show assigns selected_fy default to current:
+### Test for show assigns selected_fy default to current:
 #### ( Duplicate of first test) Double-checks that selected_fy falls back to the current fiscal year when no parameter is provided.
 
-## Test for show assigns selected_fy from param:
+### Test for show assigns selected_fy from param:
 #### Similar to “respects fiscal_year_id,” ensures selected_fy is correctly drawn from params when present.
 
-## Test for employee_records loads correct records:
+### Test for employee_records loads correct records:
 #### Checks that the fye_records array is populated and that each record includes a non-empty employee_name.
 
-## Test for calendar data is grouped by date:
+### Test for calendar data is grouped by date:
 #### Verifies that calendar_data is a Hash keyed by Date, with each value an Array of entries.
 
-## Test for show falls back to first fiscal year when no current exists:
+### Test for show falls back to first fiscal year when no current exists:
 #### After forcing all fiscal years outside today’s range, ensures selected_fy becomes the first in the list.
 
-## Test for show handles supervisor with no team:
+### Test for show handles supervisor with no team:
 #### When a supervisor has no direct reports, asserts that time_off_requests_payload is an empty Array and calendar_data an empty Hash.
 
-## Test for calendar data entries include required keys:
+### Test for calendar data entries include required keys:
 #### Confirms that each entry in calendar_data arrays includes all of :date, :employee_name, :reason, :amount, and :status.
 
-## Test for time_off_requests_payload includes decision breakdown keys:
+### Test for time_off_requests_payload includes decision breakdown keys:
 #### Ensures each payload item’s :decision_breakdown hash contains "approved", "denied", and "pending" keys.
 
-## Test for fye_records is empty if no fiscal year param and no current FY:
+### Test for fye_records is empty if no fiscal year param and no current FY:
 #### After removing all FYEs for the selected (non-current) fiscal year, checks that fye_records is an empty Array.
 
-## Test for show handles nonexistent fiscal_year_id param:
+### Test for show handles nonexistent fiscal_year_id param:
 #### With an invalid fiscal_year_id, asserts selected_fy is nil, fye_records is empty, but time_off_requests_payload still returns some requests.
 
-## Test for show filters by status with no matches yields empty payload:
+### Test for show filters by status with no matches yields empty payload:
 #### Verifies that filtering on a non-existent status returns an empty time_off_requests_payload.
 
-## Test for show does not filter by status when status param is blank:
+### Test for show does not filter by status when status param is blank:
 #### Ensures that a blank status parameter does not apply any filtering and returns all requests.
 
+##TimeOffRequests Controller Tests
+### Test for should get new
+#### Ensures that calling the new action with a valid fiscal_year_id renders successfully and assigns the correct fiscal_year_employee.
+
+### Test for new redirects when no fiscal_year_employee
+#### Verifies that, if no FiscalYearEmployee exists for the employee, the action redirects to the employee’s show page with an alert flash: “No fiscal year employee record found for this employee.”
+
+### Test for should create time off request
+#### Confirms that posting valid parameters to create increases TimeOffRequest.count by 1 and redirects to the employee’s show page.
+
+### Test for create invalid params
+#### Ensures that posting invalid parameters (e.g. missing reason) does not change the count, responds with :unprocessable_entity, and returns an errors payload in JSON.
+
+### Test for create success
+#### Verifies that posting valid parameters with as: :json responds with :created, returns success: true, and includes the newly created request’s attributes in the JSON response.
+
+### Test for should show time off request
+#### Checks that the show action renders successfully in HTML and assigns a non‐nil decision_breakdown.
+
+### Test for show JSON format
+#### Ensures that requesting show with as: :json responds with :success and includes a "decision_breakdown" key in the JSON body.
+
+### Test for should get edit
+#### Verifies that the edit action renders successfully for an existing TimeOffRequest.
+
+### Test for should update time off request (HTML)
+#### Confirms that patching valid parameters updates the record’s reason, redirects to the employee page, and persists the change.
+
+### Test for update invalid params (JSON)
+#### Ensures that patching invalid parameters with as: :json responds with :unprocessable_entity and returns an errors payload.
+
+### Test for update success JSON
+#### Verifies that patching valid parameters with as: :json responds with :ok, returns success: true, and includes the updated request in the JSON response.
+
+### Test for should handle supervisor decision approve
+#### Checks that PATCHing decision: "approve" sets all associated dates’ decision to "approved" and responds with success.
+
+### Test for supervisor_decision deny
+#### Verifies that PATCHing decision: "deny" sets each date’s decision to "denied" and responds with success.
+
+### Test for supervisor_decision more_info
+#### Ensures that PATCHing decision: "more_info" sets the request’s additional_information_date and responds with success.
+
+### Test for supervisor_decision invalid
+#### Confirms that PATCHing an invalid decision value responds with :unprocessable_entity and returns an error message "Invalid decision type" in JSON.
+
+### Test for should update date decision
+#### Checks that PATCHing update_date with decision: "denied" sets the specific date’s decision to "denied" and responds with success.
+
+### Test for update_date invalid decision
+#### Ensures that PATCHing update_date with an invalid decision responds with :unprocessable_entity and returns an error including "Invalid decision".
+
+### Test for should update all dates decisions
+#### Verifies that PATCHing update_all with decision: "approved" sets every associated date’s decision to "approved" and responds with success.
+
+### Test for update_all invalid decision
+#### Confirms that PATCHing update_all with an invalid decision responds with :unprocessable_entity and returns "Invalid decision" in the JSON error.
+
+### Test for manage action for supervisor
+#### Ensures that the manage action renders successfully, assigns the correct @supervisor, and assigns the requested @request.
 
 # View Tests  
 **Performed by:** Matthew Heering  
