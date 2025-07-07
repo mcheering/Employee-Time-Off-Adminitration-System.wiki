@@ -7,10 +7,17 @@
 * The administrator can close and reopen a year.
 * Employees can only submit requests for open years.
 
+# Initial Issues
+We must complete controller tests that remained from Iteration 2.
+
 # User stories
 As a user, I want to select the role I am using to access the system when I have multiple roles.
 
 As the Executive Assistant, I want to open a new year and have current employees automatically added to it.
+
+As the Executive Assistant, I want to approve requests digitally so employees immediately know the result.
+
+As the Executive Assistant, I want to easily request additional information from employees.
 
 **Goals**
 Week 1
