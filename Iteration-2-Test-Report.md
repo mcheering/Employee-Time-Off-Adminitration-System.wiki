@@ -80,6 +80,19 @@ The following tests confirmed that method reason_caption returned an appropriate
 **test Time off must contain valid data**
 Confirms that errors are thrown when the date and time_off_request_id attributes are nil.
 
+**test decision default value equals pending"**
+Confirms that decision equals pending for newly created TimeOff models.
+
+**test was taken defaults to true**
+Confirms that was_taken is true for newly created TimeOff models.
+
+**test for_request returns two records**
+Confirms that class method for_request returns all time-off records that have a matching time_off_request_id. 
+
+The following tests confirm that decision_caption returns certain values based on the value of decision:
+* decision_caption equals approved when decision is approved
+* decision_caption equals denied when decision is denied
+
 
 # Controller Tests
 ## Supervisors
