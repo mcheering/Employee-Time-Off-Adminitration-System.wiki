@@ -46,7 +46,8 @@
 ### Test for show does not filter by status when status param is blank:
 #### Ensures that a blank status parameter does not apply any filtering and returns all requests.
 
-##TimeOffRequests Controller Tests
+## TimeOffRequests Controller Tests
+
 ### Test for should get new
 #### Ensures that calling the new action with a valid fiscal_year_id renders successfully and assigns the correct fiscal_year_employee.
 
