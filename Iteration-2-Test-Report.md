@@ -1,5 +1,8 @@
 # Model Tests
 # Controller Tests
+Test for show defaults to current fiscal year
+Ensures that calling show with no fiscal_year_id parameter renders successfully and that selected_fy is set to the fiscal year covering today.
+
 ##Test for show defaults to current fiscal year:
 ####Ensures that calling show with no fiscal_year_id parameter renders successfully and that selected_fy is set to the fiscal year covering today. 
 ##Test for show respects fiscal_year_id param:
