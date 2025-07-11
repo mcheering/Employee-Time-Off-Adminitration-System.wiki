@@ -1,6 +1,6 @@
 **Iteration 3** wraps up the project with a minimum viable product (MVP).  It adds the following functionality.
-* Users must log in before accessing the application.
-* Users who fill multiple roles (i.e., the employee is also a supervisor and/or administrator) are presented with a dialog to select the role in which they are accessing the system.
+* ~~Users must log in before accessing the application.~~
+* ~~Users who fill multiple roles (i.e., the employee is also a supervisor and/or administrator) are presented with a dialog to select the role in which they are accessing the system.~~
 * The administrator can approve/deny time-off requests.
 * The administrator can request additional information.
 * The administrator can open a new year with active employees automatically added to it.
