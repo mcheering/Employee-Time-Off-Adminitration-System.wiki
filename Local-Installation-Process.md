@@ -19,6 +19,7 @@
 ##### gem install bundler rails
 ##### git clone https://github.com/mcheering/Employee-Time-Off-Adminitration-System.git
 ##### cd Employee-Time-Off-Adminitration-System
+##### npm install
 ##### bundle install
 ##### rake db:create
 ##### rails db:migrate
