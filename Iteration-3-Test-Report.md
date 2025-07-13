@@ -89,3 +89,18 @@
 
 - **Populate attention_requests excludes pending requests without info**  
   Confirms that when a pending TimeOffRequest exists for information, the HTML `show` action assigns an empty `@attention_requests` array.  
+
+### Fiscal Year Controller
+
+- **Successful creation of a new fiscal year**  
+  Verifies that posting valid `start_date` and `end_date` via JSON increases the `FiscalYear` count by one, responds with `201 Created`, and returns the correct `"caption": "2026"`.
+
+- **Prevention of overlapping fiscal years**  
+  Ensures that attempting to create a fiscal year with dates that overlap an existing record does not change the count, returns `422 Unprocessable Entity`, and includes an overlap validation error on `"start_date"`.
+
+- **Updating an existing fiscal year**  
+  Confirms that patching an existing fiscal year’s `end_date` via JSON returns `200 OK`, updates the record’s `end_date`, and updates the `"caption"` to match the new year.
+
+- **Reject invalid date order on update**  
+  Checks that setting the `start_date` after the `end_date` via JSON returns `422 Unprocessable Entity` and includes a validation error stating the `start_date` must be before the `end_date`.  
+
