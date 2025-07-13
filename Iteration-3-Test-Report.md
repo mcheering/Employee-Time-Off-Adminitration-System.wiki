@@ -1,6 +1,7 @@
 # Controller Tests
 ### Administrator Controller
-**Dashboard assigns employees array of hashes**  
+
+- **Dashboard assigns employees array of hashes**  
   Verifies that the `dashboard` action responds successfully and assigns `@employees` as an array of hashes containing the administrator and the three sample employees (by their IDs).
 
 - **Dashboard assigns fiscal years as hash list**  
