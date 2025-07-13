@@ -123,3 +123,151 @@
 
 - **Computes `allotted_pto_days` for a mid-year hire**  
   Asserts that a mid-year hire fixture returns a numeric value for prorated PTO allotment.  
+
+### Supervisors Controller
+
+- **Show defaults to current fiscal year**  
+  Verifies that the `show` action responds successfully, assigns `@time_off_requests_payload` as an array, and sets `@selected_fy` to the fiscal year covering today when no `fiscal_year_id` param is provided.
+
+- **Show respects fiscal_year_id param**  
+  Ensures that passing a `fiscal_year_id` in the request params selects that specific fiscal year as `@selected_fy`.
+
+- **Show filters by status**  
+  Confirms that when both `status` and `fiscal_year_id` are provided, only time-off requests matching the given status (“decided”) are included in `@time_off_requests_payload`.
+
+- **Show assigns selected_fy default to current**  
+  Tests again that, without a `fiscal_year_id` param, `@selected_fy` falls back to the current fiscal year.
+
+- **Show assigns selected_fy from param**  
+  Verifies that providing a `fiscal_year_id` param correctly overrides the default and sets `@selected_fy` to that year.
+
+- **Employee records loads correct records**  
+  Checks that `@fye_records` is an array of hashes and each record includes a non-empty `:employee_name` key.
+
+- **Calendar data is grouped by date**  
+  Ensures that `@calendar_data` is assigned as a Hash with Date keys mapping to arrays of entries.
+
+- **Show falls back to first fiscal year when no current exists**  
+  Tests that if no fiscal year spans the current date, `@selected_fy` defaults to the first entry in `@fiscal_years`.
+
+- **Show handles supervisor with no team**  
+  Verifies that a supervisor without direct reports receives an empty `@time_off_requests_payload` and an empty `@calendar_data`.
+
+- **Calendar data entries include required keys**  
+  Confirms that each entry in `@calendar_data` arrays includes the keys `:date`, `:employee_name`, `:reason`, `:amount`, and `:status`.
+
+- **Time off requests payload includes decision breakdown keys**  
+  Ensures each payload hash in `@time_off_requests_payload` contains a `:decision_breakdown` with `"approved"`, `"denied"`, and `"pending"` keys.
+
+- **FYE records is empty if no fiscal year param and no current FY**  
+  Verifies that when there is neither a current fiscal year nor any `FiscalYearEmployee` records for the selected year, `@fye_records` is an empty array.
+
+- **Show handles nonexistent fiscal_year_id param**  
+  Checks that providing an invalid `fiscal_year_id` results in `@selected_fy` being `nil`, `@fye_records` empty, and `@time_off_requests_payload` still populated.
+
+- **Show filters by status with no matches yields empty payload**  
+  Ensures that filtering by a nonexistent status returns an empty `@time_off_requests_payload`.
+
+- **Show does not filter by status when status param is blank**  
+  Confirms that supplying a blank `status` param leaves `@time_off_requests_payload` unfiltered, returning all requests for the fiscal year.  
+
+### Time Off Requests
+
+- **New action assigns fiscal year employee and responds success**  
+  Verifies that `new` renders successfully and assigns `@fiscal_year_employee` matching the given employee and fiscal year.
+
+- **New redirects when no fiscal year employee exists**  
+  Ensures that requesting `new` without a matching `FiscalYearEmployee` record redirects to the employee page with an appropriate flash alert.
+
+- **Create time off request increases count and redirects**  
+  Confirms that posting valid parameters creates a new `TimeOffRequest`, increments the record count by one, and redirects to the employee’s show page.
+
+- **Create with invalid params returns JSON errors**  
+  Checks that posting invalid parameters as JSON does not change the database, returns `422 Unprocessable Entity`, and includes an `"errors"` key in the response body.
+
+- **Create success JSON returns created status and payload**  
+  Verifies that a valid JSON `POST` returns `201 Created`, includes `"success": true`, and echoes back the new request’s attributes.
+
+- **Show time off request assigns decision breakdown**  
+  Tests that the HTML `show` action responds successfully and assigns a non-nil `@decision_breakdown`.
+
+- **Show JSON includes decision breakdown key**  
+  Ensures that the JSON `show` response contains `"decision_breakdown"` in its top-level keys.
+
+- **Edit action responds successfully**  
+  Verifies that the `edit` action for an existing request renders without error.
+
+- **Update time off request (HTML) persists changes**  
+  Confirms that patching valid HTML parameters updates the request’s `reason`, redirects to the employee page, and persists the change on reload.
+
+- **Update with invalid params (JSON) returns errors**  
+  Checks that an invalid JSON `PATCH` returns `422 Unprocessable Entity` and includes error messages in the response body.
+
+- **Update success JSON returns OK and updated data**  
+  Verifies that a valid JSON `PATCH` returns `200 OK`, includes `"success": true`, and reflects the updated `reason`.
+
+- **Supervisor decision “approve” sets all dates to approved**  
+  Ensures that invoking the supervisor’s `approve` decision marks every associated date as `"approved"` and responds successfully.
+
+- **Supervisor decision “deny” sets all dates to denied**  
+  Confirms that invoking the supervisor’s `deny` decision marks every date `"denied"` and returns a success status.
+
+- **Supervisor decision “more_info” sets additional information date**  
+  Tests that choosing `more_info` populates `additional_information_date` on the request and responds successfully.
+
+- **Supervisor decision invalid returns error**  
+  Verifies that an unrecognized decision value returns `422 Unprocessable Entity` with an `"Invalid decision type"` error.
+
+- **Update single date decision persists change**  
+  Checks that the `update_date` endpoint updates one date’s `decision`, responds successfully, and persists on reload.
+
+- **Update date with invalid decision returns error**  
+  Ensures that patching an invalid decision on a date returns `422 Unprocessable Entity` with an error message.
+
+- **Update all dates decisions marks every date**  
+  Confirms that the `update_all` endpoint applies a valid decision to all dates and responds successfully.
+
+- **Update all with invalid decision leaves previous state**  
+  Tests that supplying an invalid decision to `update_all` returns `204 No Content` and retains the existing date decisions.
+
+- **Manage action for supervisor loads request and supervisor**  
+  Verifies that the supervisor’s `manage` view responds successfully and assigns both `@supervisor` and `@request`.
+
+- **Create redirects HTML when fiscal year employee invalid**  
+  Ensures that posting with a non-existent `fiscal_year_employee_id` via HTML redirects back with a “Invalid fiscal year selected.” alert.
+
+- **Create returns JSON 422 when fiscal year employee invalid**  
+  Checks that the same invalid `fiscal_year_employee_id` via JSON returns `422 Unprocessable Entity` and includes the selection error.
+
+- **Update invalid params through JSON returns errors**  
+  Tests that a JSON `PATCH` with nil reason and no days returns `422 Unprocessable Entity` with error details.
+
+- **Update date rejects “waiting_information” as invalid enum**  
+  Confirms that passing an invalid enum (`waiting_information`) to `update_date` raises an `ArgumentError`.
+
+- **Admin manage page loads for administrators**  
+  Verifies that the admin’s `manage` action responds successfully and assigns the correct `@request`.
+
+- **Admin bulk approve (update_all) returns no_content and updates all**  
+  Checks that the admin’s `update_final_all` with `"approved"` returns `204 No Content`, sets every date to approved, and updates both `request_status` and `final_decision`.
+
+- **Admin bulk deny with non-approved decision still works**  
+  Ensures that supplying an invalid final decision returns `204 No Content`, marks dates denied, and updates status and final_decision accordingly.
+
+- **Admin can update single date and finalize on update_date**  
+  Confirms that the admin’s `update_final_date` sets a date decision, populates `final_decision_date`, and marks `request_status` and `final_decision`.
+
+- **Model `status_caption` covers all branches**  
+  Tests the human-readable `status_caption` method for `pending`, `waiting_information`, `supervisor_reviewed`, and `decided` states.
+
+- **Model `final_decision_caption` enum mapping**  
+  Verifies that the `final_decision_caption` method returns correct strings for `approved`, `denied`, and `undecided`.
+
+- **Model `ready_for_final_decision?` logic**  
+  Checks that the request is ready for final decision only when supervisor-reviewed and not yet decided, and false otherwise.
+
+- **Model `update_status!` covers all date-decision combinations**  
+  Ensures that `update_status!` correctly calculates `request_status` and `final_decision` for various mixes of pending, approved, and denied dates.
+
+- **Model validation rejects dates outside fiscal year**  
+  Confirms that adding a date before the fiscal year’s start makes the request invalid and adds an appropriate base error.  
