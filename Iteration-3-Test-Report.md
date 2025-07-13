@@ -104,3 +104,22 @@
 - **Reject invalid date order on update**  
   Checks that setting the `start_date` after the `end_date` via JSON returns `422 Unprocessable Entity` and includes a validation error stating the `start_date` must be before the `end_date`.  
 
+### Fiscal Year Employee
+
+- **Valid fixture records**  
+  Confirms that the loaded `fiscal_year_employee(:one)` fixture is valid according to model validations.
+
+- **Delegates `employee_name` to the employee’s `name`**  
+  Verifies that calling `employee_name` on the `FiscalYearEmployee` returns the associated `Employee`’s `name`.
+
+- **Delegates `fiscal_year_caption` to the fiscal year’s `caption`**  
+  Ensures that `fiscal_year_caption` on the `FiscalYearEmployee` mirrors the associated `FiscalYear`’s `caption`.
+
+- **Calculates `years_of_service` for a fixture hire date**  
+  Tests that a newly hired fixture yields `0` years of service.
+
+- **Determines `earned_vacation_days` at tier thresholds**  
+  Checks that the base-level fixture has the correct earned vacation days (0 for the initial tier).
+
+- **Computes `allotted_pto_days` for a mid-year hire**  
+  Asserts that a mid-year hire fixture returns a numeric value for prorated PTO allotment.  
