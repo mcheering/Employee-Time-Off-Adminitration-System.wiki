@@ -271,3 +271,29 @@
 
 - **Model validation rejects dates outside fiscal year**  
   Confirms that adding a date before the fiscal year’s start makes the request invalid and adds an appropriate base error.  
+
+# View Tests
+To test the views, end-to-end testing was performed using Cypress. By specifying the HTML elements and actions, you can simulate how a user would interact with the application, and catch any errors in testing due to unexpected behaviors caused by issues with the view, login, controller logic, or models. 
+
+
+**Environment Info:**
+- **Cypress Version:** 14.5.0  
+- **Browser:** Electron 130 (headless)  
+- **Node Version:** v24.1.0  
+- **Specs Found:** 3  
+- **Searched Pattern:** `cypress/e2e/**/*.cy.{js,jsx,ts,tsx}`  
+
+---
+
+## 🧪 Specs Run Results
+
+| Spec File                    | Duration | Tests | ✅ Passing | ❌ Failing | 🔄 Pending | ⏭️ Skipped |
+|-------------------------------|----------|-------|------------|------------|------------|------------|
+| `admin_dashboard.cy.js`       | 00:45    | 1     | 1          | 0          | 0          | 0          |
+| `employee_dashboard.cy.js`    | 00:07    | 1     | 1          | 0          | 0          | 0          |
+| `supervisor_dashboard.cy.js`  | 00:03    | 1     | 1          | 0          | 0          | 0          |
+
+**✅ All specs passed!**  
+⏱️ **Total Duration:** 00:56  
+🧪 **Total Specs:** 3  
+🎉 **All Passed:** Yes
