@@ -58,3 +58,9 @@ Click [here](https://github.com/mcheering/Employee-Time-Off-Adminitration-System
 
 [User Model](https://github.com/mcheering/Employee-Time-Off-Adminitration-System/wiki/User-Model)
 </details>
+
+<details>
+<summary>Known Issues and Potential Future Features</summary>
+
+[Known Issues and Potential Future Features](https://github.com/mcheering/Employee-Time-Off-Adminitration-System/wiki/Known-Issues-and-Potential-Future-Features)
+</details>
