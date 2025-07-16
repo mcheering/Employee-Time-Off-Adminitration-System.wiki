@@ -26,9 +26,10 @@ Click [here](https://github.com/mcheering/Employee-Time-Off-Adminitration-System
 [Test Report](https://github.com/mcheering/Employee-Time-Off-Adminitration-System/wiki/Iteration-2-Test-Report)
 
 **Iteration 3**
-</details>
 
 [Test Report] (https://github.com/mcheering/Employee-Time-Off-Adminitration-System/wiki/Iteration-3-Test-Report)
+
+</details>
 
 <details>
 <summary>Documentation</summary>
